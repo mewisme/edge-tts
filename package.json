@@ -1,0 +1,67 @@
+{
+  "name": "@meewmeew/edge-tts",
+  "version": "0.1.0",
+  "description": "Microsoft Edge neural text-to-speech for Node and TypeScript. Stream or save MP3 audio and SRT subtitles with 300+ voices. No browser or Windows required.",
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "speech-synthesis",
+    "microsoft-edge",
+    "edge-tts",
+    "neural-voices",
+    "node",
+    "typescript",
+    "mp3",
+    "speech",
+    "voice",
+    "srt",
+    "subtitles",
+    "websocket",
+    "ssml"
+  ],
+  "homepage": "https://github.com/mewisme/edge-tts#readme",
+  "bugs": {
+    "url": "https://github.com/mewisme/edge-tts/issues"
+  },
+  "license": "MIT",
+  "author": "Mew <hi@mewis.me>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mewisme/edge-tts.git"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "edge-tts": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "files": [
+    "dist"
+  ],
+  "directories": {
+    "doc": "docs",
+    "example": "examples"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "generate:voices": "pnpm run build && pnpm exec tsx scripts/generate-voices.ts",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

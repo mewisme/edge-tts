@@ -1,0 +1,19 @@
+# source and tooling
+src/
+scripts/
+examples/
+docs/
+
+# config (not needed in package)
+tsconfig.json
+tsconfig.build.json
+.npmrc
+.gitignore
+.cursor/
+*.tsbuildinfo
+
+# lock and dev artifacts
+bun.lock
+*.log
+*.mp3
+*.srt
